@@ -1,0 +1,26 @@
+.counter-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.counter-container h2 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.counter-container button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s;
+}
+
+.counter-container button:hover {
+  background-color: #45a049;
+}

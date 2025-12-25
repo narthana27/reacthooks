@@ -1,0 +1,14 @@
+.title{
+    color:rgb(95, 233, 64);
+    text-align:center;
+    font-weight:bold;
+    font-size:large;
+    border-radius: 20px;
+    border-color: black;
+    background-color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: url('https://tse1.mm.bing.net/th/id/OIP.EqYx7iT5bqea6ASvz76OigHaEK?pid=Api&P=0&h=180');
+    background-repeat: no-repeat;
+    padding: 50px;
+      
+}
